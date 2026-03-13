@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign-up form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="split">
+    <aside class="left">
+      <img src="photo-1585202900225-6d3ac20a6962.avif" alt="Ferns background">
+      <h1 id="logo">ODIN</h1>
+      <p class="credit">Photo by Halie West on Unsplash</p>
+    </aside>
+
+    <section class="right">
+      <div id="intro">
+        <p>This is not a real online service! You know you need something
+          like this in your life to help you realize your deepest dreams.
+        </p>
+        <p><em>You know</em> you want to.</p>
+      </div>
+
+      <form>
+        <fieldset>
+          <legend>Let's do this!</legend>
+
+          <div class="fields">
+            <div class="field">
+              <label for="first_name">FIRST NAME</label>
+              <input type="text" id="first_name" placeholder="Thor">
+            </div>
+
+            <div class="field">
+              <label for="last_name">LAST NAME</label>
+              <input type="text" id="last_name" placeholder="Odinson">
+            </div>
+
+            <div class="field">
+              <label for="mail">EMAIL</label>
+              <input type="email" id="mail">
+            </div>
+
+            <div class="field">
+              <label for="phone_number">PHONE NUMBER</label>
+              <input type="tel" id="phone_number">
+            </div>
+
+            <div class="field">
+              <label for="password">PASSWORD</label>
+              <input type="password" id="password">
+            </div>
+
+            <div class="field">
+              <label for="confirm_password">CONFIRM PASSWORD</label>
+              <input type="password" id="confirm_password">
+            </div>
+          </div>
+
+          <div class="actions">
+            <button class="btn primary">Create Account</button>
+            <p class="login">Already have an account? <a href="#">Log in</a></p>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

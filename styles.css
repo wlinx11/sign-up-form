@@ -1,0 +1,192 @@
+/* Norse local font setup */
+@font-face {
+	font-family: 'Norse';
+	src: url('norse/Norse.otf') format('opentype');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Norse';
+	src: url('norse/Norsebold.otf') format('opentype');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* Apply the Norse font site-wide with sensible fallbacks */
+body {
+	font-family: 'Norse', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+}
+
+/* Example heading weight usage */
+h1, h2, h3, h4, h5, h6 {
+	font-family: 'Norse', sans-serif;
+}
+
+/* Small helper for bold text */
+.bold {
+	font-weight: 700;
+}
+
+.logo{
+  font-family: 'Norse', sans-serif;
+}
+
+/* Support ID selector used in markup */
+#logo{
+	font-family: 'Norse', sans-serif;
+}
+
+img{
+ 	background-color: red;
+}
+
+/* Layout for split screen */
+.split{
+	display: flex;
+	min-height: 100vh;
+}
+
+.left{
+	flex: 0 0 44%;
+	position: relative;
+	overflow: hidden;
+}
+
+.left img{
+	width: 100%;
+	height: 100vh;
+	object-fit: cover;
+	display: block;
+}
+
+#logo{
+	position: absolute;
+	left: 48px;
+	top: 120px;
+	color: #fff;
+	font-size: 48px;
+	letter-spacing: 6px;
+	margin: 0;
+	mix-blend-mode: normal;
+	text-shadow: 0 2px 0 rgba(0,0,0,0.25);
+}
+
+.credit{
+	position: absolute;
+	left: 18px;
+	bottom: 18px;
+	color: rgba(255,255,255,0.85);
+	font-size: 12px;
+	opacity: 0.9;
+}
+
+.right{
+	flex: 1 1 56%;
+	background: #f6f7f7;
+	padding: 48px 64px;
+	box-sizing: border-box;
+}
+
+#intro{
+	max-width: 580px;
+	margin-bottom: 18px;
+}
+
+#intro p{
+	color: #222;
+	font-size: 16px;
+	line-height: 1.5;
+	margin: 0 0 12px 0;
+}
+
+form fieldset{
+	border: none;
+	background: #fff;
+	padding: 28px 28px 20px 28px;
+	box-shadow: 0 2px 0 rgba(0,0,0,0.06);
+}
+
+legend{
+	font-size: 20px;
+	font-weight: 700;
+	margin-bottom: 18px;
+}
+
+.fields{
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 18px 36px;
+}
+
+.field label{
+	display: block;
+	font-size: 11px;
+	color: #666;
+	letter-spacing: 1px;
+	margin-bottom: 6px;
+}
+
+.field input{
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid #e1e4e6;
+	border-radius: 3px;
+	background: #fff;
+	box-sizing: border-box;
+}
+
+.field input:focus{
+	outline: none;
+	border-color: #2b6cb0;
+	box-shadow: 0 0 0 3px rgba(43,108,176,0.06);
+}
+
+/* mimic password error state in screenshot */
+input[type="password"]{
+	border-color: #e0a0a0;
+}
+
+.actions{
+	margin-top: 22px;
+	display: flex;
+	align-items: center;
+	gap: 24px;
+}
+
+.btn{
+	padding: 12px 24px;
+	border: none;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.btn.primary{
+	background: #506b44;
+	color: #fff;
+	box-shadow: 0 2px 0 rgba(0,0,0,0.12);
+}
+
+.login{
+	margin: 0;
+	color: #333;
+}
+
+.login a{
+	color: #506b44;
+	text-decoration: none;
+	font-weight: 700;
+}
+
+@media (max-width: 900px){
+	.split{flex-direction: column}
+	.left{flex: none;height: 220px}
+	.left img{height:220px}
+	#logo{left:28px;top:40px;font-size:34px}
+	.right{padding:28px}
+	.fields{grid-template-columns:1fr}
+}
